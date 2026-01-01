@@ -1,0 +1,101 @@
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.cross {
+  display: inline-block;
+  font-display: 1.5rem;
+  font-weight: 700;
+  background-color: #e6d8d85c;
+  color: white;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  cursor: pointer;
+  margin: 30px 0 0 30px;
+  border-radius: 2px;
+}
+
+.chart {
+  width: 800px;
+  margin: auto;
+  padding: 20px;
+  margin-top: 50px;
+  background-color: #18181ce6;
+  border: 2px solid #404042;
+  border-radius: 20px;
+}
+
+.graph {
+  width: 760px;
+  height: 300px;
+  min-width: 0;
+  min-height: 300px;
+  position: relative;
+  display: block;
+}
+
+.name {
+  display: flex;
+  margin: 0 10px 30px;
+  align-items: center;
+}
+
+.name img {
+  width: 40px;
+  height: 40px;
+  margin-right: 20px;
+}
+
+.name p {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.types {
+  margin-top: 30px;
+  text-align: center;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.types button {
+  margin: 10px 20px;
+  background-color: #18181cdb;
+  border: 1px solid #3874ff;
+  color: #3874ff;
+  font-size: 1rem;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.types .selected {
+  background-color: #3874ff;
+  color: white;
+  transition: all .2s ease-in-out;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px 20px 0;
+}
+
+.details div {
+  display: flex;
+  font-size: 1.1rem;
+}
+
+.details p {
+  margin-right: 7px;
+  color: #3874ff;
+  font-weight: 700;
+}
